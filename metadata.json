@@ -1,0 +1,6 @@
+{
+  "name": "Woven Banaras",
+  "description": "Premium Zara-inspired luxury fashion app for exquisite Banarasi silk sarees, complete with visual style guides, customer and admin dashboards, and AI styling assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Elegant Gold thin circle ring -->
+    <path
+        android:strokeColor="#D4AF37"
+        android:strokeWidth="1.2"
+        android:strokeAlpha="0.5"
+        android:pathData="M 54,54 m -42,0 a 42,42 0 1,1 84,0 a 42,42 0 1,1 -84,0" />
+
+    <!-- Ornate Gold traditional design 'W' -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M 23.76,30.24 L 38.88,77.76 L 54,47.52 L 69.12,77.76 L 84.24,30.24 L 77.76,30.24 L 64.8,66.96 L 54,38.88 L 43.2,66.96 L 30.24,30.24 Z" />
+
+    <!-- Core paisley dot detail -->
+    <path
+        android:fillColor="#D4AF37"
+        android:pathData="M 54,30.24 m -2.5,0 a 2.5,2.5 0 1,1 5,0 a 2.5,2.5 0 1,1 -5,0" />
+</vector>
